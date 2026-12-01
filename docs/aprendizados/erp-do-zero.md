@@ -4,7 +4,7 @@ title: Construir um ERP do zero
 
 # Construir um ERP do zero
 
-<p class="lede">Como engenheiro de software fundador, desenhei e construí um ERP SaaS inteiro: arquitetura, modelagem de banco, backend, frontend e infraestrutura na AWS. O que a pilha completa ensina é diferente do que cada camada ensina sozinha.</p>
+<p class="lede">Como engenheiro de software fundador na Hunt Unique Treasures, desenhei e construí um ERP SaaS inteiro: arquitetura, modelagem de banco, backend, frontend e infraestrutura na AWS. O que a pilha completa ensina é diferente do que cada camada ensina sozinha.</p>
 
 ## O schema é a decisão que você não desfaz
 

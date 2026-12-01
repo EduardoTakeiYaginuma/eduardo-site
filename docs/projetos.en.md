@@ -4,105 +4,60 @@ title: Projects
 
 # Projects
 
-<p class="lede">Eight projects that represent what I do. For each one: the problem, the technical decision that mattered, and where the code lives.</p>
+<p class="lede">Professional work first, then the engineering and research that left open code behind. For each one: the problem, the decision that mattered, and where the code lives when it is public.</p>
 
-## In production
+## Professional work
 
 <div class="cards" markdown>
 
 <div markdown>
-### Cantina
-A prepaid-balance canteen system for events — camps and seasons. Customers with
-balances, products and stock, one-off sales, per-event reports and an audit
-trail. 164 endpoints under `/api/v1`, with idle session expiry and the notion of
-an *active event* at the centre of the model.
+### SaaS ERP — Hunt Unique Treasures
+Founding software engineer. I designed and built the product from scratch:
+system architecture, database modelling, backend, frontend and AWS
+infrastructure — the whole stack, with nobody to hand the problem to.
 
-The documentation is not in the README: it lives in a wiki with installation,
-concepts, API reference and architecture as separate pages.
+The decisions that carried the rest came early: tenant isolation treated as an
+architectural layer rather than a column in a `WHERE` clause, and entities
+modelled around what happens when the world changes — a product is
+discontinued, a price moves, an old sale must not rewrite itself.
 
-<p class="stack">FastAPI · SQLAlchemy · SQLite · Python 3.11 · Docker</p>
+<p class="stack">Architecture · Data modelling · Backend · Frontend · AWS</p>
 
-[Backend](https://github.com/EduardoTakeiYaginuma/cantina-backend) ·
-[Interface](https://github.com/EduardoTakeiYaginuma/cantina-swift-flow)
+Closed source.
 </div>
 
 <div markdown>
-### Cantina — interface
-The other side of the same system. A sidebar that expands on hover on desktop,
-a bottom bar with a "More" menu on phones: two real navigations, not one
-shrunken down.
+### Camada
+Current position. Backend and platform engineering: Python services,
+integrations between systems, operational data and the infrastructure that
+holds it all up.
 
-The unusual decision is that the API address is resolved at runtime from a
-`public/config.js` generated when the container boots — which makes it possible
-to open the system from a phone, over the local network IP, with no rebuild.
+This is where the least visible part of the craft weighs most — contracts
+between services, what happens when an external integration fails halfway
+through, and the real cost of every architectural choice.
 
-<p class="stack">React · TypeScript · Vite · shadcn/ui · Tailwind</p>
+<p class="stack">Python · PostgreSQL · AWS · Kubernetes</p>
 
-[View the repository](https://github.com/EduardoTakeiYaginuma/cantina-swift-flow)
-</div>
-
-<div markdown>
-### denós
-A mobile-first application that runs in the browser. The engineering detail is
-the demo mode: with it on, an empty field does not block the flow, so you can
-walk through sign-in → sign-up → creation during a live presentation — while
-anything actually typed is still validated, and the validation can be shown on
-the spot.
-
-<p class="stack">React · TypeScript · Vite · Tailwind 4</p>
-
-[View the repository](https://github.com/EduardoTakeiYaginuma/denos)
+Closed source.
 </div>
 
 </div>
 
-## Engineering and architecture
+## Engineering and research
 
 <div class="cards" markdown>
 
 <div markdown>
 ### Microservice platform
-Auth, Account, Order, Product, Exchange and a Gateway in front — each service in
-its own repository, in Spring Boot. A serious exercise in system boundaries:
-where each piece of data lives, who is allowed to ask what, and what happens
-when a service does not answer.
+Auth, Account, Order, Product, Exchange and a Gateway in front — each service
+in its own repository, in Spring Boot. A serious exercise in system
+boundaries: where each piece of data lives, who is allowed to ask what, and
+what happens when a service does not answer.
 
 <p class="stack">Java · Spring Boot · Kafka · Docker</p>
 
 [View the repository](https://github.com/EduardoTakeiYaginuma/Platform-Project)
 </div>
-
-<div markdown>
-### TMDB — movie search and rating
-A full-stack application over the public TMDB API. React frontend with Zustand
-for state and React Router; Flask backend with caching, Marshmallow
-serialisation and SQLite persisted in a Docker volume. The whole thing comes up
-with one `docker compose up`.
-
-<p class="stack">React · TypeScript · Zustand · Flask · SQLite · Docker Compose</p>
-
-[Case](https://github.com/EduardoTakeiYaginuma/TMDB-case) ·
-[API](https://github.com/EduardoTakeiYaginuma/TMDB-api) ·
-[UI](https://github.com/EduardoTakeiYaginuma/TMDB-ui)
-</div>
-
-<div markdown>
-### AWS cost dashboard
-Separate frontend and backend for visualising cloud spend. Infrastructure
-looking at itself: the AWS bill becomes data, and the data becomes an
-architecture decision.
-
-<p class="stack">TypeScript · AWS</p>
-
-[Frontend](https://github.com/EduardoTakeiYaginuma/aws-dashboard-front) ·
-[Backend](https://github.com/EduardoTakeiYaginuma/aws-dashboard-backend)
-</div>
-
-</div>
-
-## Machine learning and research
-
-<div class="cards" markdown>
 
 <div markdown>
 ### Melanoma screening from images
@@ -124,7 +79,7 @@ Medicine and Healthcare course.
 Four activities from the Artificial Neural Networks and Deep Learning course,
 published as a site. The perceptron is hand-written on NumPy, without
 scikit-learn. Every report quotes results produced by a versioned script — no
-numbers typed into the prose by hand.
+number is typed into the prose by hand.
 
 <p class="stack">PyTorch · NumPy · MkDocs Material</p>
 
@@ -134,9 +89,9 @@ numbers typed into the prose by hand.
 
 <div markdown>
 ### MLOps: the model is not the deliverable
-Three repositories on the same idea — `ml-ops`, `ml-ops-deploy` and
-`ml-ops-CICD-class`. Training is the easy part; what you ship is the pipeline
-that retrains, evaluates and publishes without anyone intervening.
+Training is the easy part; what you ship is the pipeline that retrains,
+evaluates and publishes without anyone intervening. Three repositories on that
+same idea, from pipeline to deploy.
 
 <p class="stack">Python · CI/CD · Docker</p>
 
@@ -146,6 +101,25 @@ that retrains, evaluates and publishes without anyone intervening.
 
 </div>
 
-!!! note "Work that is not public"
-    Part of what I build lives in private repositories and does not appear here.
-    If it is relevant to a particular conversation, ask.
+## Off the main track
+
+<div class="cards" markdown>
+
+<div markdown>
+### Cantina
+A prepaid-balance canteen system for events — camps and seasons. Customers
+with balances, products and stock, one-off sales, per-event reports and an
+audit trail: 164 endpoints, with the notion of an *active event* at the centre
+of the model.
+
+It is here less for its complexity than for its documentation: installation,
+concepts, API reference and architecture as separate pages, rather than a
+README that grows forever.
+
+<p class="stack">FastAPI · SQLAlchemy · SQLite · React · TypeScript</p>
+
+[Backend](https://github.com/EduardoTakeiYaginuma/cantina-backend) ·
+[Interface](https://github.com/EduardoTakeiYaginuma/cantina-swift-flow)
+</div>
+
+</div>

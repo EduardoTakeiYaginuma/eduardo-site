@@ -6,15 +6,18 @@ title: Sobre
 
 <p class="lede">Engenheiro de software e estudante de Ciência da Computação no Insper. São Paulo, Brasil.</p>
 
-Comecei pelo que quase todo mundo começa — uma página em HTML, em 2023 — e o
-caminho desde então foi na direção do que sustenta o sistema em vez do que
-aparece nele: modelagem de dados, contratos de API, pipelines que entregam sem
-mão humana, infraestrutura que não surpreende na fatura.
+Comecei em eletroeletrônica e migrei para software, e o caminho desde então foi
+na direção do que sustenta o sistema em vez do que aparece nele: modelagem de
+dados, contratos de API, pipelines que entregam sem mão humana, infraestrutura
+que não surpreende na fatura.
 
-Como engenheiro de software fundador, desenhei e construí um ERP SaaS do zero:
-arquitetura, banco, backend, frontend e infraestrutura na AWS. Minha pesquisa
-acadêmica tratou de gestão de dívida técnica, e esse tema continua sendo a
-lente pela qual olho qualidade de código e evolução de sistema no longo prazo.
+Como engenheiro de software fundador na Hunt Unique Treasures, desenhei e
+construí um ERP SaaS do zero: arquitetura, banco, backend, frontend e
+infraestrutura na AWS. Hoje trabalho com backend e plataforma na Camada.
+
+Minha pesquisa acadêmica tratou de gestão de dívida técnica, e esse tema
+continua sendo a lente pela qual olho qualidade de código e evolução de sistema
+no longo prazo.
 
 Tenho interesse particular por engenharia de backend, sistemas distribuídos e
 software que permanece manutenível depois que o entusiasmo inicial passa.
@@ -32,6 +35,13 @@ texto, o texto está incompleto.
 
 **Preferir o chato que dura.** Tecnologia nova entra quando resolve um problema
 que eu tenho, não quando é interessante.
+
+## Formação
+
+| Período | Curso | Instituição |
+|---|---|---|
+| Jan 2023 — Dez 2026 | Bacharelado em Ciência da Computação | Insper |
+| Jan 2020 — Dez 2022 | Técnico em Eletroeletrônica | Unicamp |
 
 ## Contato
 

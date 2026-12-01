@@ -4,94 +4,78 @@ title: Path
 
 # Path
 
-<p class="lede">The milestones below come from public repositories and the dates each one was created. It is a timeline of code written, not of titles held.</p>
+<p class="lede">From an electronics technician diploma to software running in production. Six years in which the object changed — from circuit to system — and the method did not.</p>
 
 <div class="timeline" markdown>
 
 <div markdown>
-<span class="when">February 2023</span>
-<span class="what">First account, first HTML</span>
-It starts with a static site. `Pagina-H`, plain HTML, no framework at all. It
-earns its place as the reference point for everything that comes after.
+<span class="when">January 2020 — December 2022</span>
+<span class="what">Electronics Technician, Unicamp</span>
+Before any line of code, three years learning to debug something physical:
+measure before forming an opinion, isolate the component before replacing the
+board, and accept that a system fails for more than one reason at a time. It is
+the origin of how I still debug software.
 </div>
 
 <div markdown>
-<span class="when">2024</span>
-<span class="what">Computer Science at Insper — data and statistics</span>
-The year code turns into analysis. Exploratory analysis of the Ames housing
-data, the machine learning course, the first notebooks. Learning to look at a
-dataset before modelling it.
+<span class="when">January 2023</span>
+<span class="what">Computer Science at Insper</span>
+A change of scale: from component to system. The early years go to
+fundamentals — data structures, statistics, data analysis — and the later ones
+to architecture, distributed systems and machine learning.
 </div>
 
 <div markdown>
-<span class="when">March 2025</span>
-<span class="what">Java microservices</span>
-`Platform-Project` and the Spring Boot service family — Auth, Account, Order,
-Product, Exchange, Gateway. One repository per service, communication between
-them, a gateway in front. The first time the hard part stopped being the
-algorithm and became the boundary between systems.
+<span class="when">2025</span>
+<span class="what">Microservices: the hard part stops being the algorithm</span>
+Auth, Account, Order, Product, Exchange and a Gateway in front, in Spring Boot.
+The first time the difficulty sat not inside a service but on the boundary
+between them — who owns which data, and what the system does when a neighbour
+does not answer.
 </div>
 
 <div markdown>
-<span class="when">September 2025</span>
-<span class="what">Cantina: a system born of a real need</span>
-A prepaid-balance canteen system for events — camps and seasons. It starts with
-the interface (`cantina-swift-flow`) and, in January 2026, gets its own backend.
-Today it runs 164 endpoints, stock control, sales, per-event reports and an
-audit trail.
+<span class="when">Hunt Unique Treasures</span>
+<span class="what">Founding software engineer — a SaaS ERP from scratch</span>
+Architecture, database modelling, backend, frontend and AWS infrastructure.
+Building the whole stack alone teaches what no single layer does: where the
+layers lie to each other, and that every architectural choice carries a monthly
+invoice. It is also where the technical debt research stopped being academic.
 </div>
 
 <div markdown>
-<span class="when">Founding software engineer</span>
-<span class="what">A SaaS ERP from scratch</span>
-Architecture, database modelling, backend, frontend and AWS infrastructure —
-the whole stack, from blueprint to deploy. This is where the technical debt
-research stopped being academic.
+<span class="when">2026</span>
+<span class="what">Applied machine learning</span>
+Melanoma screening from dermatoscopic images, neural networks from the
+perceptron to the variational autoencoder, MLOps pipelines. The common thread
+is the same refusal: a result that does not come out of a versioned script does
+not go into the report.
 </div>
 
 <div markdown>
-<span class="when">First half of 2026</span>
-<span class="what">MLOps, computer vision, cloud</span>
-`ml-ops`, `ml-ops-deploy`, `ml-ops-CICD-class`: the model is not the
-deliverable, the pipeline is. Over the same period, computer vision at Insper
-and an AWS cost dashboard with separate frontend and backend.
+<span class="when">Currently — Camada</span>
+<span class="what">Backend and platform</span>
+Python services, integrations between systems, and the infrastructure that
+supports a live operation. Software that cannot go down, because there is
+somebody on the other side waiting for an answer.
 </div>
 
 <div markdown>
-<span class="when">April 2026</span>
-<span class="what">AI applied to medicine</span>
-Binary melanoma screening from dermatoscopic images, with Gabriel Fernando
-Missaka Mendes. Lesion-centric preprocessing guided by segmentation masks,
-offline augmentation kept as a separate export step, and an honest comparison
-between training with and without it.
-</div>
-
-<div markdown>
-<span class="when">August 2026</span>
-<span class="what">Neural networks, documented in public</span>
-The Artificial Neural Networks and Deep Learning course becomes a published
-MkDocs site: a perceptron hand-written on NumPy, an MLP, variational
-autoencoders. One report per activity, with the code that produced every figure.
-</div>
-
-<div markdown>
-<span class="when">November 2026</span>
-<span class="what">denós</span>
-A mobile-first application running in the browser — React, TypeScript, Vite and
-Tailwind 4 — with a demo mode designed for presenting live.
+<span class="when">December 2026</span>
+<span class="what">Graduation</span>
+Completion of the Computer Science degree.
 </div>
 
 </div>
-
-!!! note "To complete"
-    Start and end dates of professional roles are not in the public
-    repositories — only the code is. Fill in the periods where it makes sense.
 
 ## Education
 
-**Insper — Computer Science.** São Paulo.
+| Period | Programme | Institution |
+|---|---|---|
+| Jan 2023 — Dec 2026 | BSc in Computer Science | Insper |
+| Jan 2020 — Dec 2022 | Electronics Technician | Unicamp |
 
-Courses that left a repository behind: Machine Learning, Computer Vision,
-Artificial Neural Networks and Deep Learning, MLOps, Object Architecture,
-Hardware-Software Systems, Artificial Intelligence in Medicine and Healthcare,
-Natural Language Processing.
+Courses that left a public repository behind: Artificial Neural Networks and
+Deep Learning, Artificial Intelligence in Medicine and Healthcare, Computer
+Vision, MLOps, Object Architecture, Hardware-Software Systems, Natural Language
+Processing, Machine Learning.

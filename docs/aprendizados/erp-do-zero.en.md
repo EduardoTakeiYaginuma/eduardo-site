@@ -4,7 +4,7 @@ title: Building an ERP from scratch
 
 # Building an ERP from scratch
 
-<p class="lede">As a founding software engineer I designed and built an entire SaaS ERP: architecture, database modelling, backend, frontend and AWS infrastructure. What the full stack teaches is different from what each layer teaches alone.</p>
+<p class="lede">As a founding software engineer at Hunt Unique Treasures I designed and built an entire SaaS ERP: architecture, database modelling, backend, frontend and AWS infrastructure. What the full stack teaches is different from what each layer teaches alone.</p>
 
 ## The schema is the decision you do not undo
 
