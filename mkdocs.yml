@@ -1,0 +1,105 @@
+site_name: Eduardo Takei Yaginuma
+site_author: Eduardo Takei Yaginuma
+site_description: Engenheiro de software. Trajetória, projetos e aprendizados.
+site_url: https://eduardotakeiyaginuma.github.io/eduardo-site/
+repo_url: https://github.com/EduardoTakeiYaginuma/eduardo-site
+repo_name: EduardoTakeiYaginuma/eduardo-site
+copyright: Eduardo Takei Yaginuma
+
+theme:
+  name: material
+  # Same choice as the neural-networks site: no Google Fonts request, the
+  # stylesheet falls back to the reader's own system faces.
+  font: false
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - content.code.copy
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.sections
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tilde
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: pt
+          name: Português
+          default: true
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Eduardo Takei Yaginuma
+          site_description: Software engineer. Path, projects and notes.
+          nav_translations:
+            Início: Home
+            Trajetória: Path
+            Projetos: Projects
+            Aprendizados: Notes
+            Sobre: About
+            Dívida técnica não é bagunça: Technical debt is not mess
+            Construir um ERP do zero: Building an ERP from scratch
+            Documentação como produto: Documentation as a product
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/EduardoTakeiYaginuma
+      name: GitHub
+
+nav:
+  - Início: index.md
+  - Trajetória: trajetoria.md
+  - Projetos: projetos.md
+  - Aprendizados:
+      - aprendizados/index.md
+      - Dívida técnica não é bagunça: aprendizados/divida-tecnica.md
+      - Construir um ERP do zero: aprendizados/erp-do-zero.md
+      - Documentação como produto: aprendizados/documentacao.md
+  - Sobre: sobre.md

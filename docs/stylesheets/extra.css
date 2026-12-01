@@ -1,0 +1,213 @@
+/* ---------------------------------------------------------------------------
+   Personal identity: ink on paper, one warm accent (vermilion), serif headings.
+   Deliberately unrelated to any employer's brand. System faces only, so the
+   page carries no third-party font request.
+   --------------------------------------------------------------------------- */
+
+:root {
+  --eu-serif: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino,
+    Charter, Georgia, serif;
+  --eu-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --eu-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+
+/* Light ------------------------------------------------------------------- */
+[data-md-color-scheme="default"] {
+  --eu-paper: #fbf9f6;
+  --eu-surface: #ffffff;
+  --eu-ink: #15171c;
+  --eu-muted: #63676f;
+  --eu-rule: #e4ded5;
+  --eu-accent: #b8411f;
+  --eu-accent-soft: #f3e4de;
+
+  --md-primary-fg-color: var(--eu-ink);
+  --md-primary-bg-color: var(--eu-paper);
+  --md-accent-fg-color: var(--eu-accent);
+  --md-default-bg-color: var(--eu-paper);
+  --md-default-fg-color: var(--eu-ink);
+  --md-default-fg-color--light: var(--eu-muted);
+  --md-default-fg-color--lighter: var(--eu-rule);
+  --md-typeset-color: var(--eu-ink);
+  --md-typeset-a-color: var(--eu-accent);
+  --md-code-bg-color: #f3efe9;
+}
+
+/* Dark -------------------------------------------------------------------- */
+[data-md-color-scheme="slate"] {
+  --eu-paper: #101216;
+  --eu-surface: #171a20;
+  --eu-ink: #e7e9ed;
+  --eu-muted: #9aa0ab;
+  --eu-rule: #272b33;
+  --eu-accent: #e8794f;
+  --eu-accent-soft: #2a1d18;
+
+  --md-hue: 225;
+  --md-primary-fg-color: var(--eu-paper);
+  --md-primary-bg-color: var(--eu-ink);
+  --md-accent-fg-color: var(--eu-accent);
+  --md-default-bg-color: var(--eu-paper);
+  --md-default-fg-color: var(--eu-ink);
+  --md-typeset-color: var(--eu-ink);
+  --md-typeset-a-color: var(--eu-accent);
+  --md-code-bg-color: #1b1f26;
+}
+
+/* Type -------------------------------------------------------------------- */
+body,
+.md-typeset {
+  font-family: var(--eu-sans);
+  font-size: 0.82rem;
+  line-height: 1.72;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-header__topic > .md-ellipsis {
+  font-family: var(--eu-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--eu-ink);
+}
+
+.md-typeset h1 {
+  font-size: 2rem;
+  line-height: 1.18;
+  margin-bottom: 0.4rem;
+}
+
+.md-typeset h2 {
+  font-size: 1.32rem;
+  margin-top: 2.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--eu-rule);
+}
+
+.md-typeset h3 { font-size: 1.04rem; margin-top: 1.8rem; }
+
+.md-typeset code,
+.md-typeset pre { font-family: var(--eu-mono); }
+
+/* Header / nav ------------------------------------------------------------ */
+.md-header {
+  background: var(--eu-paper);
+  color: var(--eu-ink);
+  border-bottom: 1px solid var(--eu-rule);
+  box-shadow: none;
+}
+.md-header__title { font-family: var(--eu-serif); font-size: 0.86rem; }
+.md-tabs { background: var(--eu-paper); color: var(--eu-ink); }
+.md-search__form { background: var(--md-code-bg-color); }
+.md-nav { font-size: 0.73rem; }
+.md-nav__title { font-family: var(--eu-serif); }
+
+/* The one hairline of accent: active nav item. ---------------------------- */
+.md-nav__link--active { color: var(--eu-accent); }
+
+/* Lede: the opening paragraph of a page ----------------------------------- */
+.md-typeset .lede {
+  font-family: var(--eu-serif);
+  font-size: 1.04rem;
+  line-height: 1.6;
+  color: var(--eu-muted);
+  margin: 0 0 2rem;
+  max-width: 34em;
+}
+
+/* Timeline ---------------------------------------------------------------- */
+.md-typeset .timeline { margin: 1.6rem 0; }
+
+.md-typeset .timeline > div {
+  position: relative;
+  padding: 0 0 1.7rem 1.5rem;
+  border-left: 1px solid var(--eu-rule);
+}
+.md-typeset .timeline > div:last-child { border-left-color: transparent; padding-bottom: 0; }
+
+.md-typeset .timeline > div::before {
+  content: "";
+  position: absolute;
+  left: -3.5px;
+  top: 0.52rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--eu-accent);
+}
+
+.md-typeset .timeline .when {
+  display: block;
+  font-family: var(--eu-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
+  color: var(--eu-muted);
+  text-transform: uppercase;
+}
+
+.md-typeset .timeline .what {
+  font-family: var(--eu-serif);
+  font-size: 1rem;
+  display: block;
+  margin: 0.1rem 0 0.25rem;
+}
+
+.md-typeset .timeline p { margin: 0; color: var(--eu-muted); font-size: 0.78rem; }
+
+/* Project cards ----------------------------------------------------------- */
+.md-typeset .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.9rem;
+  margin: 1.5rem 0;
+}
+
+.md-typeset .cards > div {
+  border: 1px solid var(--eu-rule);
+  border-radius: 3px;
+  padding: 1.05rem 1.15rem;
+  background: var(--eu-surface);
+}
+
+.md-typeset .cards h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
+  border: 0;
+  padding: 0;
+}
+
+.md-typeset .cards p { margin: 0 0 0.6rem; font-size: 0.77rem; color: var(--eu-muted); }
+.md-typeset .cards p:last-child { margin-bottom: 0; }
+
+.md-typeset .stack {
+  font-family: var(--eu-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.03em;
+  color: var(--eu-muted);
+  border-top: 1px solid var(--eu-rule);
+  padding-top: 0.55rem;
+}
+
+/* Footer ------------------------------------------------------------------ */
+.md-footer { background: var(--eu-surface); color: var(--eu-muted); }
+.md-footer-meta { background: var(--eu-surface); border-top: 1px solid var(--eu-rule); }
+.md-footer-meta .md-footer-copyright,
+.md-footer-meta .md-social__link { color: var(--eu-muted); }
+.md-footer__link { color: var(--eu-ink); }
+
+/* Tables / rules ---------------------------------------------------------- */
+.md-typeset table:not([class]) { border: 1px solid var(--eu-rule); font-size: 0.75rem; }
+.md-typeset table:not([class]) th { background: var(--md-code-bg-color); font-weight: 600; }
+.md-typeset hr { border-bottom-color: var(--eu-rule); }
+
+/* Phone ------------------------------------------------------------------- */
+@media screen and (max-width: 44.9em) {
+  .md-typeset h1 { font-size: 1.6rem; }
+  .md-typeset .cards { grid-template-columns: 1fr; }
+}
+
+/* Cards share a row height; keep their closing line on the baseline. */
+.md-typeset .cards > div { display: flex; flex-direction: column; }
+.md-typeset .cards > div > p:last-child { margin-top: auto; }
